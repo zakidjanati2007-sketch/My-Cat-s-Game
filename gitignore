@@ -1,0 +1,32 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory captures
+*.pidb
+*.svd
+*.pdb
+*.mdb
+
+# Unity3D generated meta/cache files
+sysinfo.txt
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.gamemode
+*.bak
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
